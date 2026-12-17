@@ -3,7 +3,7 @@
 만다라트 목표표, 메모, 일정 캘린더를 하나로 합친 개인 목표 관리 웹 서비스입니다.
 메모와 일정을 8개 세부 목표 중 하나에 연결하고, 같은 색으로 표시해 목표와 일상을 이어 줍니다.
 
-- 배포 URL: **[Vercel 배포 후 여기에 입력]**
+- 배포 URL: https://mandalart-planner-pi.vercel.app
 - 과목: 데이터 리터러시 기초 (2026 가을학기) 과제 4
 - 문서: [`docs/PRD_and_AI_Report.pdf`](docs/PRD_and_AI_Report.pdf) (PRD와 AI 개발 보고서)
 
